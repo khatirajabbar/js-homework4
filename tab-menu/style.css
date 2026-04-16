@@ -1,0 +1,43 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+.tab-container {
+  margin-top: 40px;
+  width: 500px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab-btn.active {
+  background: palevioletred;
+  color: white;
+}
+
+.tab-content {
+  display: none;
+  padding: 20px;
+  border: 2px solid palevioletred;
+  border-radius: 0 6px 6px 6px;
+}
+
+.tab-content.active {
+  display: block;
+}
